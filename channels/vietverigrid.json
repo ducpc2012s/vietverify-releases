@@ -1,0 +1,15 @@
+{
+    "app":  "vietverigrid",
+    "name":  "VietVeriGrid",
+    "version":  "0.19.1",
+    "pub_date":  "2026-11-20",
+    "notes":  "Phát hành chính thức VietVeriGrid 0.19.1: tích hợp hệ thống tự động cập nhật (xác thực SHA-256), tối ưu mở file Excel lớn (giảm ~73% RAM, không treo cửa sổ), giao diện tiếng Việt Alabaster Jade và bộ cài MSI static-CRT.",
+    "release_url":  "https://github.com/ducpc2012s/vietverify-releases/releases/tag/vietverigrid-v0.19.1",
+    "platforms":  {
+                      "windows-x64":  {
+                                          "url":  "https://github.com/ducpc2012s/vietverify-releases/releases/download/vietverigrid-v0.19.1/VietVeriGrid-0.19.1-windows-x64.msi",
+                                          "sha256":  "ca2c317a7c89bf2475858c3fff8256331d0b567f12f82dd62a0b0b07f1bed3e4",
+                                          "size":  20889600
+                                      }
+                  }
+}

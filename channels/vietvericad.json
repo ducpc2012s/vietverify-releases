@@ -1,0 +1,15 @@
+{
+    "app":  "vietvericad",
+    "name":  "VietVeriCAD",
+    "version":  "0.21.0",
+    "pub_date":  "2026-11-20",
+    "notes":  "Phát hành chính thức VietVeriCAD 0.21.0: tích hợp hệ thống tự động cập nhật (xác thực SHA-256), giao diện tiếng Việt, đọc/vẽ DWG/DXF tốc độ cao và bộ cài MSI static-CRT.",
+    "release_url":  "https://github.com/ducpc2012s/vietverify-releases/releases/tag/vietvericad-v0.21.0",
+    "platforms":  {
+                      "windows-x64":  {
+                                          "url":  "https://github.com/ducpc2012s/vietverify-releases/releases/download/vietvericad-v0.21.0/VietVeriCAD-0.21.0-windows-x64.msi",
+                                          "sha256":  "a89bfa67ceaee500d8c579291a1c363078d84280b2e5b0609522ecc778c54b9a",
+                                          "size":  31657984
+                                      }
+                  }
+}
