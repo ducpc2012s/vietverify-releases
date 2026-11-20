@@ -1,0 +1,15 @@
+{
+    "app":  "vietveriword",
+    "name":  "VietVeriWord",
+    "version":  "0.18.1",
+    "pub_date":  "2026-11-20",
+    "notes":  "Phát hành chính thức VietVeriWord 0.18.1: tích hợp hệ thống tự động cập nhật (xác thực SHA-256), giao diện tiếng Việt, khổ giấy A4 mặc định và bộ cài MSI static-CRT.",
+    "release_url":  "https://github.com/ducpc2012s/vietverify-releases/releases/tag/vietveriword-v0.18.1",
+    "platforms":  {
+                      "windows-x64":  {
+                                          "url":  "https://github.com/ducpc2012s/vietverify-releases/releases/download/vietveriword-v0.18.1/VietVeriWord-0.18.1-windows-x64.msi",
+                                          "sha256":  "cec01de9993d34b45fb72597bbe56b5857947b0dbf09b2579bc417c9db24c3d8",
+                                          "size":  48087040
+                                      }
+                  }
+}
