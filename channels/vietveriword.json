@@ -1,15 +1,15 @@
 {
     "app":  "vietveriword",
     "name":  "VietVeriWord",
-    "version":  "0.18.1",
-    "pub_date":  "2026-11-20",
-    "notes":  "Phát hành chính thức VietVeriWord 0.18.1: tích hợp hệ thống tự động cập nhật (xác thực SHA-256), giao diện tiếng Việt, khổ giấy A4 mặc định và bộ cài MSI static-CRT.",
-    "release_url":  "https://github.com/ducpc2012s/vietverify-releases/releases/tag/vietveriword-v0.18.1",
+    "version":  "0.19.0",
+    "pub_date":  "2026-11-27",
+    "notes":  "Phát hành chính thức VietVeriWord 0.19.0: tích hợp trình biên tập Sơ đồ tư duy (MindMap) nguyên bản trên Ribbon chung, dùng chung nhóm Phông chữ của Word với toàn bộ phông hệ thống, hỗ trợ thu gọn/mở rộng nhánh (+/-), nhúng trực tiếp vào tệp .docx và nhấp đúp mở sửa lại nguyên trạng, cùng tối ưu độ sắc nét giao diện.",
+    "release_url":  "https://github.com/ducpc2012s/vietverify-releases/releases/tag/vietveriword-v0.19.0",
     "platforms":  {
                       "windows-x64":  {
-                                          "url":  "https://github.com/ducpc2012s/vietverify-releases/releases/download/vietveriword-v0.18.1/VietVeriWord-0.18.1-windows-x64.msi",
-                                          "sha256":  "cec01de9993d34b45fb72597bbe56b5857947b0dbf09b2579bc417c9db24c3d8",
-                                          "size":  48087040
+                                          "url":  "https://github.com/ducpc2012s/vietverify-releases/releases/download/vietveriword-v0.19.0/VietVeriWord-0.19.0-windows-x64.msi",
+                                          "sha256":  "070f74681348e06b7575812056f618cf2730c8ede34a2f3a4aa77dece4ae652e",
+                                          "size":  51589120
                                       }
                   }
 }
