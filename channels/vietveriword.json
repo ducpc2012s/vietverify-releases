@@ -1,15 +1,15 @@
 {
     "app":  "vietveriword",
     "name":  "VietVeriWord",
-    "version":  "0.19.0",
+    "version":  "0.19.1",
     "pub_date":  "2026-11-27",
-    "notes":  "Phát hành chính thức VietVeriWord 0.19.0: tích hợp trình biên tập Sơ đồ tư duy (MindMap) nguyên bản trên Ribbon chung, dùng chung nhóm Phông chữ của Word với toàn bộ phông hệ thống, hỗ trợ thu gọn/mở rộng nhánh (+/-), nhúng trực tiếp vào tệp .docx và nhấp đúp mở sửa lại nguyên trạng, cùng tối ưu độ sắc nét giao diện.",
-    "release_url":  "https://github.com/ducpc2012s/vietverify-releases/releases/tag/vietveriword-v0.19.0",
+    "notes":  "Bản cập nhật VietVeriWord 0.19.1: khi mở MindMap từ tài liệu trống của Word sẽ mặc định khởi tạo dự án trống sạch (chỉ 1 chủ đề trung tâm, đồng bộ ngôn ngữ giao diện), tách trạng thái MindMap độc lập theo từng cửa sổ tài liệu và bổ sung nút tạo sơ đồ trống nhanh trong màn hình Mẫu.",
+    "release_url":  "https://github.com/ducpc2012s/vietverify-releases/releases/tag/vietveriword-v0.19.1",
     "platforms":  {
                       "windows-x64":  {
-                                          "url":  "https://github.com/ducpc2012s/vietverify-releases/releases/download/vietveriword-v0.19.0/VietVeriWord-0.19.0-windows-x64.msi",
-                                          "sha256":  "070f74681348e06b7575812056f618cf2730c8ede34a2f3a4aa77dece4ae652e",
-                                          "size":  51589120
+                                          "url":  "https://github.com/ducpc2012s/vietverify-releases/releases/download/vietveriword-v0.19.1/VietVeriWord-0.19.1-windows-x64.msi",
+                                          "sha256":  "01e5c0a4ade9b2924a2ebb8cf60964dc66cf9aa748b505e068f537391bfa721c",
+                                          "size":  51675136
                                       }
                   }
 }
