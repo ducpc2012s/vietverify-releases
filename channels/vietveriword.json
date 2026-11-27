@@ -1,15 +1,15 @@
 {
     "app":  "vietveriword",
     "name":  "VietVeriWord",
-    "version":  "0.19.1",
+    "version":  "0.19.2",
     "pub_date":  "2026-11-27",
-    "notes":  "Bản cập nhật VietVeriWord 0.19.1: khi mở MindMap từ tài liệu trống của Word sẽ mặc định khởi tạo dự án trống sạch (chỉ 1 chủ đề trung tâm, đồng bộ ngôn ngữ giao diện), tách trạng thái MindMap độc lập theo từng cửa sổ tài liệu và bổ sung nút tạo sơ đồ trống nhanh trong màn hình Mẫu.",
-    "release_url":  "https://github.com/ducpc2012s/vietverify-releases/releases/tag/vietveriword-v0.19.1",
+    "notes":  "Bản cập nhật VietVeriWord 0.19.2: thiết kế lại toàn bộ hộp thoại thông báo \u0026 tiến trình tải cập nhật theo chuẩn Windows 11 Fluent hiện đại (thanh tiến trình 8px sắc nét, hiển thị tốc độ tải \u0026 thời gian còn lại, không còn spinner đè chữ) và sửa lỗi khởi chạy tự động bộ cài MSI khi bấm Khởi động lại để cài đặt trên Windows.",
+    "release_url":  "https://github.com/ducpc2012s/vietverify-releases/releases/tag/vietveriword-v0.19.2",
     "platforms":  {
                       "windows-x64":  {
-                                          "url":  "https://github.com/ducpc2012s/vietverify-releases/releases/download/vietveriword-v0.19.1/VietVeriWord-0.19.1-windows-x64.msi",
-                                          "sha256":  "01e5c0a4ade9b2924a2ebb8cf60964dc66cf9aa748b505e068f537391bfa721c",
-                                          "size":  51675136
+                                          "url":  "https://github.com/ducpc2012s/vietverify-releases/releases/download/vietveriword-v0.19.2/VietVeriWord-0.19.2-windows-x64.msi",
+                                          "sha256":  "7fcb009194cf233afd140b8760f1db4ce133e23c2da6b32ac426419e7aa60509",
+                                          "size":  51560448
                                       }
                   }
 }
